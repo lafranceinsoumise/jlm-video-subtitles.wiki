@@ -23,7 +23,7 @@ chmod u+x bin/setup.sh
 chmod u+x bin/backup.sh
 ```
 
-Puis, lancez-le :
+Puis, lancez son installation :
 
 ```
 bin/setup.sh
