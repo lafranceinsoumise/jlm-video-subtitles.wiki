@@ -6,7 +6,8 @@
 
 ## Capitales :
   - Pensez à en mettre en début de phrase.
-  - Elles ne sont pas obligatoires après des points de suspension ```...```. **Exemple :** "Je me disais... tu serais pas allé manger ?"
+  - Elles ne sont pas obligatoires après des points de suspension `...`. **Exemple :** "Je me disais... tu serais pas allé manger ?"
+  - Elles sont à éviter après un point-virgule `;`.
 
 ## Blocs de sous-titres :
   - Tentez de les rendre cohérents : évitez par exemple de rédiger pour la même phrase trois lignes dans un bloc, puis deux mots dans le bloc suivant.
