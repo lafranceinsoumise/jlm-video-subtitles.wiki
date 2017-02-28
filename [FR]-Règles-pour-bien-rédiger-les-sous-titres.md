@@ -1,8 +1,8 @@
 # Règles pour bien rédiger vos sous-titres
 
 ## Ponctuation :
-  - En français, on met un espace entre le mot précédent et les caractères ```?```, ```!```, ```:```. **Exemple :** "Je vais manger !"
-  - En anglais, on ne met pas d'espace entre le mot précédent et les caractères ```?```, ```!```, ```:```. **Exemple :** "I'm going to eat!"
+  - En français, on met un espace entre le mot précédent et les caractères `?`, `!`, `:`. **Exemple :** "Je vais manger !"
+  - En anglais, on ne met pas d'espace entre le mot précédent et les caractères `?`, `!`, `:`. **Exemple :** "I'm going to eat!"
 
 ## Capitales :
   - Pensez à en mettre en début de phrase.
