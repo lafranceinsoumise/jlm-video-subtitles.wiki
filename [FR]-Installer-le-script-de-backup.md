@@ -1,6 +1,16 @@
-## Installation (Linux)
+Cette section est pour les ninjas qui veulent faire tourner le script de sauvegarde des sous-titres chez eux.
 
-_Vous allez avoir besoin d'un terminal._
+Vous allez avoir besoin de :
+- un terminal
+- python
+- virtualenv _(optionnel, mais recommandé)_
+- git
+- clefs d'API Youtube
+- clefs d'API Github
+- un peu de temps et de patience
+
+
+## Installation (Linux)
 
 Clonez ce dépôt localement :
 
