@@ -80,8 +80,6 @@ Dans chaque projet, vous retrouverez des colonnes. Dans les projets de sous-titr
 
 Vous pouvez glisser-déposer les issues d'une colonne à l'autre.
 
-![Aperçu du lien Add cards](http://img15.hostingpics.net/pics/125279Capturedcran20170109221602.png)
-
 
 # Astuces
 
