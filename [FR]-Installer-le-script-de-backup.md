@@ -47,4 +47,4 @@ bin/backup.sh --help
 
 ---
 
-Contactez @Goutte pour plus de précisions ; merci de détailler ce que vous avez essayé et là où ça pêche !
+Contactez @Goutte pour plus de précisions ; merci de détailler ce que vous avez essayé !
