@@ -11,7 +11,7 @@
 ## Blocs de sous-titres :
   - Tentez de les rendre cohérents : évitez par exemple de rédiger pour la même phrase trois lignes dans un bloc, puis deux mots dans le bloc suivant.
   - Vous pouvez coller les blocs les uns aux autres, surtout si l'espace entre deux d'entre eux est petit.
-  - Vous pouvez ajouter un saut de ligne dans un bloc en faisant ```shift``` + ```entrée```.
+  - Vous pouvez ajouter un saut de ligne dans un bloc en faisant ```Maj``` + ```Entrée```.
 
 ## Notes de traducteur ou d'auteur :
   - Si vous avez à en placer, mettez les entre crochets : `[` et `]`.
