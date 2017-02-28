@@ -7,7 +7,7 @@ Vous allez avoir besoin de :
 - git
 - clefs d'API Youtube
 - clefs d'API Github
-- un peu de temps et de patience
+- un peu de patience
 
 
 ## Installation (Linux)
@@ -44,3 +44,7 @@ bin/setup.sh
 ```
 bin/backup.sh --help
 ```
+
+---
+
+Contactez @Goutte pour plus de précisions ; merci de détailler ce que vous avez essayé et là où ça pêche !
